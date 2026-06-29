@@ -1,0 +1,178 @@
+[
+  {
+    "nomor": 5,
+    "items": [
+      {
+        "nama": "Mochi Strawberry",
+        "harga": 6000,
+        "qty": 5
+      }
+    ],
+    "total": 30000,
+    "bayar": 30000.0,
+    "kembalian": 0.0,
+    "jam_order": "10:32:12",
+    "jam_selesai": "10:58:05"
+  },
+  {
+    "nomor": 6,
+    "items": [
+      {
+        "nama": "Mochi Durian",
+        "harga": 7000,
+        "qty": 1
+      },
+      {
+        "nama": "Mochi Keju",
+        "harga": 6000,
+        "qty": 1
+      }
+    ],
+    "total": 13000,
+    "bayar": 15000.0,
+    "kembalian": 2000.0,
+    "jam_order": "10:32:26"
+  },
+  {
+    "nomor": 7,
+    "items": [
+      {
+        "nama": "Mochi Coklat",
+        "harga": 5000,
+        "qty": 4
+      }
+    ],
+    "total": 20000,
+    "bayar": 20000.0,
+    "kembalian": 0.0,
+    "jam_order": "10:32:39"
+  },
+  {
+    "nomor": 8,
+    "items": [
+      {
+        "nama": "Mochi Durian",
+        "harga": 7000,
+        "qty": 7
+      }
+    ],
+    "total": 49000,
+    "bayar": 50000.0,
+    "kembalian": 1000.0,
+    "jam_order": "10:32:47"
+  },
+  {
+    "nomor": 9,
+    "items": [
+      {
+        "nama": "Mochi Kacang Merah",
+        "harga": 5000,
+        "qty": 6
+      },
+      {
+        "nama": "Mochi Coklat",
+        "harga": 5000,
+        "qty": 1
+      },
+      {
+        "nama": "Mochi Matcha",
+        "harga": 6000,
+        "qty": 1
+      }
+    ],
+    "total": 41000,
+    "bayar": 41000.0,
+    "kembalian": 0.0,
+    "jam_order": "10:32:59"
+  },
+  {
+    "nomor": 10,
+    "items": [
+      {
+        "nama": "Mochi Keju",
+        "harga": 6000,
+        "qty": 7
+      }
+    ],
+    "total": 42000,
+    "bayar": 42000.0,
+    "kembalian": 0.0,
+    "jam_order": "10:33:07"
+  },
+  {
+    "nomor": 11,
+    "items": [
+      {
+        "nama": "Mochi Kacang Merah",
+        "harga": 5000,
+        "qty": 7
+      }
+    ],
+    "total": 35000,
+    "bayar": 35000.0,
+    "kembalian": 0.0,
+    "jam_order": "10:33:16"
+  },
+  {
+    "nomor": 12,
+    "items": [
+      {
+        "nama": "Mochi Coklat",
+        "harga": 5000,
+        "qty": 8
+      },
+      {
+        "nama": "Mochi Matcha",
+        "harga": 6000,
+        "qty": 1
+      },
+      {
+        "nama": "Mochi Kacang Merah",
+        "harga": 5000,
+        "qty": 1
+      },
+      {
+        "nama": "Mochi Strawberry",
+        "harga": 6000,
+        "qty": 1
+      },
+      {
+        "nama": "Mochi Keju",
+        "harga": 6000,
+        "qty": 1
+      }
+    ],
+    "total": 63000,
+    "bayar": 65000.0,
+    "kembalian": 2000.0,
+    "jam_order": "10:33:28"
+  },
+  {
+    "nomor": 13,
+    "items": [
+      {
+        "nama": "Mochi Coklat",
+        "harga": 5000,
+        "qty": 8
+      }
+    ],
+    "total": 40000,
+    "bayar": 40000.0,
+    "kembalian": 0.0,
+    "jam_order": "10:33:39"
+  },
+  {
+    "nomor": 14,
+    "items": [
+      {
+        "nama": "Mochi Coklat",
+        "harga": 5000,
+        "qty": 12
+      }
+    ],
+    "total": 60000,
+    "bayar": 60000.0,
+    "kembalian": 0.0,
+    "jam_order": "10:42:09"
+  }
+]
